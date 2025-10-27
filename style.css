@@ -1,0 +1,85 @@
+.div1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: cornflowerblue;
+    width: 120px;
+    height: 120px;
+    color: white;
+    border: dashed purple 5px; 
+}
+
+.div2{
+    display: flex;
+    justify-content: end;
+    background-color: red;
+    width: 120px;
+    height: 120px;
+    color: white; 
+    border: dashed black 5px;
+}
+
+.div3{
+    display: flex;
+    justify-content: left;
+    background-color: blue;
+    width: 120px;
+    height: 120px;
+    color: white;
+    border: dashed black 5px;
+}
+
+.div4{
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    background-color: brown;
+    width: 120px;
+    height: 120px;
+    color: white;
+    border: dashed black 5px;
+}
+
+.div5{
+    background-color: green;
+    width: 120px;
+    height: 120px;
+    color:  white;
+    border: dashed black 5px;
+}
+
+
+/*PROFILE CARDS STYLING?*/
+
+.profile-card{
+    width: 500px;
+    height: 320px;
+    background-color: crimson;
+    margin-left: 20px;
+    margin-left: auto;
+}
+.window1{
+    background-color: aqua;
+    width: 60px;
+    height: 60px;
+    
+}
+.window2{
+    background-color: aquamarine;
+    width: 60px;
+    height: 60px;
+}
+.window3{
+    background-color: black;
+    width: 60px;
+    height: 60px;
+}
+.window4{
+    background-color: blueviolet;
+    width: 60px;
+    height: 60px;
+}
+.parents{
+    display: flex;
+    gap: 10px;
+}
